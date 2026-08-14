@@ -24,7 +24,7 @@ Project Structure
 
 Installations:
 1. Clone the repository
-git clone YOUR_URL_REPOSITORY 
+git clone https://github.com/Sarmad-khan1/BMI-Calculator 
 
 2. Move into the project folder 
 cd BMI-Calculator
